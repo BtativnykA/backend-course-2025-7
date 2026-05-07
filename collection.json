@@ -1,0 +1,213 @@
+{
+  "info": {
+    "_postman_id": "bb42771a-1028-4606-86e8-5de838b527bc",
+    "name": "Inventory API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54265134",
+    "_collection_link": "https://go.postman.co/collection/54265134-bb42771a-1028-4606-86e8-5de838b527bc?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Register Copy",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "inventory_name",
+              "value": "Ноутбук",
+              "type": "text",
+              "uuid": "bef96471-bef2-4f1d-b955-5526a23a423f"
+            },
+            {
+              "key": "description",
+              "value": "Робочий ноутбук",
+              "type": "text",
+              "uuid": "bdb701d3-5b82-4eed-92a2-04a2c07d44dc"
+            },
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "91a3ef0e-4c6f-42b5-8af9-0359b7c64a53",
+              "src": "postman-cloud:///1f149f2b-1974-4470-b078-39e8bfc08eb6"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/register",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "register"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get All Copy",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/inventory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get One Copy",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/inventory/674c59de-16b7-4cfc-99ed-0a2d3e239cfa",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory",
+            "674c59de-16b7-4cfc-99ed-0a2d3e239cfa"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Item Copy",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"new\",\"description\":\"new\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/inventory/674c59de-16b7-4cfc-99ed-0a2d3e239cfa",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory",
+            "674c59de-16b7-4cfc-99ed-0a2d3e239cfa"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Photo Copy",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/inventory/674c59de-16b7-4cfc-99ed-0a2d3e239cfa/photo",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory",
+            "674c59de-16b7-4cfc-99ed-0a2d3e239cfa",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Photo Copy",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "photo",
+              "type": "file",
+              "uuid": "00b96451-f5a2-4f2a-a0be-70a0987696a5",
+              "src": "postman-cloud:///1f149f65-4a41-4d20-8a9c-984b8279d217"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:3000/inventory/674c59de-16b7-4cfc-99ed-0a2d3e239cfa/photo",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory",
+            "674c59de-16b7-4cfc-99ed-0a2d3e239cfa",
+            "photo"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Delete Copy",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/inventory/674c59de-16b7-4cfc-99ed-0a2d3e239cfa",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "inventory",
+            "674c59de-16b7-4cfc-99ed-0a2d3e239cfa"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Search Copy",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/search",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "search"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
