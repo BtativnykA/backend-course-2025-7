@@ -1,0 +1,32 @@
+{
+  "name": "backend-course-2025-7",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "nodemon main.js",
+    "inspect": "node --inspect main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BtativnykA/backend-course-2025-7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/BtativnykA/backend-course-2025-7/issues"
+  },
+  "homepage": "https://github.com/BtativnykA/backend-course-2025-7#readme",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "pg": "^8.20.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
